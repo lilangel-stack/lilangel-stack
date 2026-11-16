@@ -1,9 +1,9 @@
 
 # 👋 I'm Angel Florez
 
-### Software Developer | Systems Engineering Student | Aspiring Full Stack Developer
+### Software Developer | Systems Engineering  | Aspiring Full Stack Developer
 
-I'm a Systems Engineering student from Colombia passionate about building software solutions, solving problems, and continuously learning new technologies.
+I'm a Systems Engineering  from Colombia passionate about building software solutions, solving problems, and continuously learning new technologies.
 
 I'm currently focused on Full Stack Development, strengthening my skills in backend development, databases, and software architecture while exploring the possibilities of Artificial Intelligence.
 
