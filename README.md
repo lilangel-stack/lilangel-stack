@@ -1,38 +1,158 @@
+# 👨‍💻 Angel Florez
 
-#  I'm Angel Florez
+<div align="center">
 
-### Software Developer | Systems Engineering  | Aspiring Full Stack Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Software+Developer;Full+Stack+Engineer;Backend+Development;Exploring+AI+Engineering" />
 
-I'm a Systems Engineering  from Colombia passionate about building software solutions, solving problems, and continuously learning new technologies.
+<br/>
 
-I'm currently focused on Full Stack Development, strengthening my skills in backend development, databases, and software architecture while exploring the possibilities of Artificial Intelligence.
+**Building software. Solving problems. Engineering the future.**
 
-### 🚀 About Me
+<br/>
 
-- 🎓 Studying Systems Engineering.
-- 💻 Interested in Full Stack Development and software engineering.
-- 🌱 Continuously learning and building projects to improve my skills.
-- 🧠 Interested in Artificial Intelligence, cloud computing, and scalable applications.
-- 🛠️ Focused on writing clean, maintainable, and efficient code.
-- 🎯 Working toward becoming a well-rounded software engineer.
+[![GitHub](https://img.shields.io/badge/GitHub-lilangel--stack-181717?style=flat-square&logo=github)](https://github.com/lilangel-stack)
+[![Location](https://img.shields.io/badge/Location-Colombia-blue?style=flat-square&logo=googlemaps)](#)
+[![Profile Views](https://komarev.com/ghpvc/?username=lilangel-stack&style=flat-square&color=38BDF8)](https://github.com/lilangel-stack)
 
-
-
-### 📍 Colombia
+</div>
 
 ---
 
+## `$ whoami`
 
+```javascript
+const angel = {
+    name: "Angel Florez",
+    role: "Software Developer",
+    education: "Systems Engineering",
+    location: "Colombia",
 
+    interests: [
+        "Backend Engineering",
+        "Full Stack Development",
+        "Artificial Intelligence",
+        "Software Architecture",
+        "Distributed Systems"
+    ],
 
+    currentlyLearning: [
+        "Data Structures & Algorithms",
+        "Python",
+        "AI Engineering",
+        "System Design"
+    ],
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=lilangel-stack&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=lilangel-stack&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=lilangel-stack&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+    mindset: "Build things that solve real problems."
+};
+```
 
 ---
 
+## ⚡ Technical Skills
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,cpp" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite" />
+
+### Tools & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,linux,vscode" />
+
+</div>
+
+---
+
+## 🧠 Engineering Interests
+
+| Area | Focus |
+|---|---|
+| Backend Engineering | APIs, authentication, business logic |
+| Software Architecture | Clean Architecture, SOLID, Design Patterns |
+| Databases | SQL, data modeling, query optimization |
+| Artificial Intelligence | LLMs, RAG, embeddings, AI applications |
+| Distributed Systems | Scalability, concurrency, communication |
+| DevOps | Docker, CI/CD, cloud infrastructure |
+
+---
+
+## 🚀 Projects & Experiments
+
+I enjoy building practical applications and exploring engineering concepts through real-world projects.
+
+Some areas I'm actively working on:
+
+- **Inventory Management SaaS** — Business logic, inventory operations, databases and application architecture.
+- **AI-powered Applications** — Exploring how LLMs and RAG can solve practical problems.
+- **Backend Systems** — Designing APIs, authentication, database models and scalable services.
+
+Explore my repositories:
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/lilangel-stack?tab=repositories)
+
+</div>
+
+---
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lilangel-stack&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lilangel-stack&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=lilangel-stack&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 Current Mission
+
+```text
+[+] Improve problem-solving skills
+[+] Master backend engineering
+[+] Build production-ready applications
+[+] Explore AI Engineering
+[+] Understand software architecture
+[+] Become a better software engineer
+```
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/lilangel-stack">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+**"Great software is not just written. It is engineered."**
+
+</div>
 
