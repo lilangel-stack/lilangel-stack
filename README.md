@@ -18,7 +18,7 @@
 
 ---
 
-## `$ whoami`
+## 
 
 ```javascript
 const angel = {
