@@ -76,7 +76,7 @@ const angel = {
 
 ---
 
-## 🧠 Engineering Interests
+## 🧠 Engineering 
 
 | Area | Focus |
 |---|---|
