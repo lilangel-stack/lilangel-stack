@@ -152,7 +152,6 @@ Explore my repositories:
 
 <br/><br/>
 
-**"Great software is not just written. It is engineered."**
 
 </div>
 
