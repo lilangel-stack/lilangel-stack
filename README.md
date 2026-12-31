@@ -1,6 +1,5 @@
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=200&section=header&text=Angel%20Florez&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20%26%20Backend%20Software%20Engineer&descSize=18&descAlignY=60&descColor=38BDF8" alt="Angel Florez Header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=200&section=header&text=Angel%20Florez&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20%E2%80%A2%20Backend%20Software%20Engineer&descSize=18&descAlignY=60&descColor=38BDF8" alt="Angel Florez Header" />
 </div>
 
 <div align="center">
