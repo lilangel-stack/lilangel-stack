@@ -13,7 +13,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-lilangel--stack-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lilangel-stack)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%A1ngel-santiago-fl%C3%B3rez-salazar-69908b311/)
 [![Location](https://img.shields.io/badge/Colombia-0284C7?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 [![Profile Views](https://komarev.com/ghpvc/?username=lilangel-stack&style=for-the-badge&color=38BDF8&label=VIEWS)](https://github.com/lilangel-stack)
 
